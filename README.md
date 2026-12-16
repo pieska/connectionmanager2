@@ -70,3 +70,14 @@ Testing
 ========================
 $ dbus-run-session -- gnome-shell --nested --wayland 
 
+
+Notes
+========================
+
+**Please set your terminal in preferences again after the update.**
+The configuration now stores the terminal by name (e.g. `"tilix"`) instead of
+by its position in a list. An old setting is not carried over: until you choose
+your terminal again, connections open in GNOME Terminal.
+if you already use GNOME Terminal you have to switch to an other termninal and
+back to GNOME Terminal to update the config.
+
